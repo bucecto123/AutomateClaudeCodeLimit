@@ -1,0 +1,17 @@
+{
+  "name": "claude-session-reset",
+  "version": "1.0.0",
+  "description": "Auto-reset Claude session limits via system tray app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node src/setup.js",
+    "start": "node src/tray.js",
+    "uninstall": "node src/uninstall.js"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0",
+    "systray2": "^2.0.0",
+    "node-notifier": "^10.0.1"
+  }
+}
