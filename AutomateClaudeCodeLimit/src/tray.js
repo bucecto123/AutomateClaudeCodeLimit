@@ -1,4 +1,5 @@
-import SysTray from 'systray2';
+import systray2 from 'systray2';
+const SysTray = systray2.default || systray2;
 import notifier from 'node-notifier';
 import fs from 'fs';
 import path from 'path';
